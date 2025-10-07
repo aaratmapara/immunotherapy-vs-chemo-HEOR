@@ -1,0 +1,14 @@
+# requirements.txt — R package dependencies for "immunotherapy-vs-chemo-HEOR"
+
+# Core modeling and simulation
+heemod
+dplyr
+
+# Visualization
+ggplot2
+
+# Data handling and export
+readr
+
+# Optional (for CEAC and sensitivity plotting)
+tidyr
